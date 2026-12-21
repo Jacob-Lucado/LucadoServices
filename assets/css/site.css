@@ -251,3 +251,29 @@ p{margin:0 0 1em;max-width:62ch}
 .news ul{margin:0;padding-left:20px}
 .news li{margin:0 0 8px}
 .news code{font:500 .9em var(--mono);background:#dcebee;padding:2px 6px;border-radius:5px}
+
+/* Streamify's example now-playing card */
+.np-mock{display:flex;align-items:center;gap:16px;padding:14px 18px 14px 14px;border-radius:20px;background:#0f1724;border:1px solid rgba(255,255,255,.1);box-shadow:0 18px 40px rgba(0,0,0,.35);position:relative;overflow:hidden}
+.np-art{width:84px;height:84px;border-radius:14px;flex:none;display:grid;place-items:center;font-size:34px;color:#fff;background:linear-gradient(135deg,#7c6cff,#4da3ff)}
+.np-txt{min-width:0;flex:1;display:flex;flex-direction:column;gap:2px;color:#f4f8fd}
+.np-txt small{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#4da3ff}
+.np-txt b{font-size:22px;line-height:1.2}
+.np-txt span{font-size:14px;color:#a9bad2}
+.np-bar{display:block;height:4px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:8px;overflow:hidden}
+.np-bar i{display:block;height:100%;width:42%;background:linear-gradient(90deg,#4da3ff,#7c6cff);animation:npbar 9s linear infinite}
+@keyframes npbar{from{width:8%}to{width:96%}}
+.np-eq{display:flex;align-items:flex-end;gap:3px;height:40px}
+.np-eq i{width:5px;height:100%;border-radius:3px;background:linear-gradient(180deg,#4da3ff,#7c6cff);transform-origin:bottom;animation:npeq 1s ease-in-out infinite}
+.np-eq i:nth-child(2){animation-delay:-.2s}.np-eq i:nth-child(3){animation-delay:-.5s}.np-eq i:nth-child(4){animation-delay:-.1s}.np-eq i:nth-child(5){animation-delay:-.7s}.np-eq i:nth-child(6){animation-delay:-.35s}.np-eq i:nth-child(7){animation-delay:-.6s}
+@keyframes npeq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.np-lyric{margin:18px 0 0;text-align:center;font-weight:800;font-size:22px;color:#fff;text-shadow:0 0 18px rgba(77,163,255,.6)}
+@media (prefers-reduced-motion:reduce){.np-bar i,.np-eq i{animation:none}}
+
+/* Lucado Booster's example status panel */
+.boost-mock{border-radius:18px;background:#0b1220;color:#e6edf6;padding:18px 20px;box-shadow:0 18px 40px rgba(10,42,48,.25);border:1px solid rgba(102,192,244,.25);font-size:15px}
+.bm-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.bm-h b{font-size:20px;color:#66c0f4}.bm-h span{color:#8f98a0;font-size:13px}
+.bm-game{color:#a9bad2;margin-bottom:12px}
+.bm-row{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid rgba(255,255,255,.07)}
+.bm-row span{color:#a9bad2}.bm-row b{color:#4ade80}
+.bm-foot{margin-top:10px;font-size:13px;color:#8f98a0}
