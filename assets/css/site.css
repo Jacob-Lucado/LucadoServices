@@ -283,3 +283,7 @@ p{margin:0 0 1em;max-width:62ch}
 .ext-k b{font-size:12px;color:#ffb74d}
 .ext-k .d{color:#7bd88f}
 @media (max-width:760px){.shopband .btn{justify-self:start}}
+/* the smallest phones: grid children may shrink, and long words wrap */
+.product>*,.hero .wrap>*,.shopband>*{min-width:0}
+.product h2,.product h3,.product p,.product li{overflow-wrap:anywhere}
+@media (max-width:360px){.product{padding:22px 18px}}
