@@ -287,3 +287,5 @@ p{margin:0 0 1em;max-width:62ch}
 .product>*,.hero .wrap>*,.shopband>*{min-width:0}
 .product h2,.product h3,.product p,.product li{overflow-wrap:anywhere}
 @media (max-width:360px){.product{padding:22px 18px}}
+
+.p-shot{width:100%;height:auto;border-radius:18px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.35)}
